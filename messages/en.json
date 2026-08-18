@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Forge & Fade — Barbershop",
+    "description": "Premium barbershop — classic cuts, sharp fades, and modern style."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "barbers": "Barbers",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "eyebrow": "Bishkek's finest barbershop",
+    "title": "Precision cuts.\nUnmatched care.",
+    "subtitle": "Every cut is craft in a master's hands. Welcome to where classic technique meets modern style.",
+    "cta_primary": "Book an appointment",
+    "cta_secondary": "Explore services",
+    "stat_years": "years of craft",
+    "stat_clients": "happy clients",
+    "stat_rating": "average rating"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Pick what suits you",
+    "subtitle": "Every service is delivered with premium products and respect for your time.",
+    "items": [
+      {
+        "name": "Classic Haircut",
+        "price": "$15",
+        "desc": "Precision cut tailored to your style. Includes a hot towel finish and premium product."
+      },
+      {
+        "name": "Haircut + Beard",
+        "price": "$20",
+        "desc": "Our most popular combo. Full haircut paired with a sculpted beard trim and line-up."
+      },
+      {
+        "name": "Beard Trim",
+        "price": "$10",
+        "desc": "Clean edges, sharp lines. The perfect shape for any beard length or style."
+      },
+      {
+        "name": "Hair Styling",
+        "price": "$12",
+        "desc": "Blow-dry, texture, and style finished with premium grooming products for lasting hold."
+      }
+    ]
+  },
+  "barbers": {
+    "eyebrow": "Team",
+    "title": "Meet the barbers",
+    "subtitle": "Every barber has their own hand and style — all working toward the same goal: your trust.",
+    "years": "years experience",
+    "items": [
+      { "name": "Marat Kosmbetov", "title": "Master Barber", "exp": "12" },
+      { "name": "Jamshid Rysbekov", "title": "Senior Barber", "exp": "8" },
+      { "name": "Daniyar Satybaldiev", "title": "Fade Specialist", "exp": "5" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Our craftsmanship"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What our clients say",
+    "items": [
+      {
+        "name": "Aibek T.",
+        "date": "August 2026",
+        "text": "Best haircut I've had in years. Marat really listened to what I wanted and delivered something even better. I'll be back every month."
+      },
+      {
+        "name": "Nurlan M.",
+        "date": "July 2026",
+        "text": "Clean shop, professional barbers, incredible attention to detail. The beard trim was flawless — sharp, exact lines."
+      },
+      {
+        "name": "Timur N.",
+        "date": "July 2026",
+        "text": "Found my go-to spot. Jamshid is a wizard with a fade. The atmosphere feels premium without being pretentious."
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Pick your time",
+    "subtitle": "Fill out the form and we'll take care of the rest. Confirmation comes by SMS or call.",
+    "form": {
+      "name": "Your name",
+      "name_placeholder": "Enter your name",
+      "phone": "Phone number",
+      "phone_placeholder": "+996 XXX XXX XXX",
+      "service": "Service",
+      "service_placeholder": "Select a service",
+      "barber": "Barber",
+      "barber_placeholder": "Select a barber",
+      "barber_any": "Any barber",
+      "date": "Date",
+      "date_placeholder": "Pick a date",
+      "time": "Time",
+      "time_placeholder": "Pick a time",
+      "submit": "Confirm booking",
+      "success_title": "Booking received!",
+      "success_desc": "We'll be in touch shortly to confirm your chosen time."
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Find us",
+    "address_label": "Address",
+    "address": "123 Chuy Avenue, Bishkek",
+    "phone_label": "Phone",
+    "hours_label": "Working hours",
+    "hours": "Mon – Sat: 09:00 – 20:00\nSun: 10:00 – 18:00",
+    "email_label": "Email"
+  },
+  "footer": {
+    "tagline": "Precision cuts, unmatched care — every single day.",
+    "rights": "All rights reserved."
+  }
+}
